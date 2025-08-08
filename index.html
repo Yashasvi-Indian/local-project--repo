@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    
+    <meta charset="UTF-8">
+    <title>My Portfolio</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="ui.css">
+    <style>
+        body { font-family: Arial, sans-serif; margin: 0; background: #f4f4f4; }
+        header { background: #333; color: #fff; padding: 20px 0; text-align: center; }
+        nav a { color: #fff; margin: 0 15px; text-decoration: none; }
+        .container { max-width: 900px; margin: 30px auto; background: #87838391; padding: 30px; border-radius: 8px; }
+        section { margin-bottom: 40px; }
+        h2 { color: #af9a9a; }
+        .projects { display: flex; flex-wrap: wrap; gap: 20px; }
+        .project { background: #333232; padding: 15px; border-radius: 6px; flex: 1 1 250px; }
+        footer { text-align: center; padding: 15px 0; background: #333; color: #fff; margin-top: 40px; }
+        img.profile { width: 120px; border-radius: 50%; margin-bottom: 15px; }
+    </style>
+</head>
+<body>
+    <header>
+        <img src="profile.jpg" alt="Web developer" class="profile">
+        <h1>Yashasvi</h1>
+        <nav>
+            <a href="#about">About</a>
+            <a href="#projects">Projects</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
+    <div class="container">
+        <section id="about">
+            <h2>About Me</h2>
+            <p>
+                Hello! I'm a passionate web developer with experience in HTML, CSS, JavaScript, bootstrap and more. I love building beautiful and functional websites.
+            </p>
+        </section>
+        <section id="projects">
+            <h2>Projects</h2>
+            <div class="projects">
+                <div class="project">
+                    <h3>Project One</h3>
+                    <p> my portfoilo website which you are seeing now</p>
+                    <a href="#">View </a>
+                </div>
+                <div class="project">
+                    <h3>Project Two</h3>
+                    <p> working on it</p>
+                    <a href="#">View </a>
+                </div>
+                <!-- Add more projects as needed -->
+            </div>
+        </section>
+        <section id="contact">
+            <h2>Contact</h2>
+            <p>Email: <a href="yashasvisaxena89@gmail.com">yashasvisaxena89@gmail.com</a></p>
+            <p>LinkedIn: <a href="https://linkedin.com/in/yourprofile" target="_blank">yourprofile</a></p>
+        </section>
+    </div>
+    <footer>
+        &copy; 2025, Yashasvi. 
+    </footer>
+</body>
+</html>
